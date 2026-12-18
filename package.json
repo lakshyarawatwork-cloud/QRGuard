@@ -1,0 +1,14 @@
+{
+  "name": "qrguard",
+  "version": "2.1.0",
+  "description": "QRGuard – Zero-Trust QR Security Scanner & Quishing Defense Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "py": "python server.py"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
